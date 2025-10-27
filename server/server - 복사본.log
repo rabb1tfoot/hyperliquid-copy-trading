@@ -1,0 +1,420 @@
+[server]: Server is running at http://localhost:3001
+[websocket]: Connected to Hyperliquid WebSocket API.
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x3993ab7a19b7908e73ac8e9bec15430c256fccb3
+Trade Value: 99,999.404
+Coin: BTC, Side: B, Size: 0.86729
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x3993ab7a19b7908e73ac8e9bec15430c256fccb3...
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x0fd468a73084daa6ea77a9261e40fdec3e67e0c7
+Trade Value: 99,999.404
+Coin: BTC, Side: B, Size: 0.86729
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x0fd468a73084daa6ea77a9261e40fdec3e67e0c7...
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00
+Trade Value: 61,759.828
+Coin: BTC, Side: B, Size: 0.53564
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00...
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0xc6ac58a7a63339898aeda32499a8238a46d88e84
+Trade Value: 80,350.049
+Coin: BTC, Side: A, Size: 0.69686
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0xc6ac58a7a63339898aeda32499a8238a46d88e84...
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x94c9fe206ea43185e3de2a42d7b6fb91bb5622bf
+Trade Value: 80,350.049
+Coin: BTC, Side: A, Size: 0.69686
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x94c9fe206ea43185e3de2a42d7b6fb91bb5622bf...
+--- WHALE ANALYSIS REPORT ---
+Address: 0x0fd468a73084daa6ea77a9261e40fdec3e67e0c7
+-----------------------------
+Cumulative Profit: 16,612.30
+Win Rate: 62.54%
+Avg. PnL per Trade: 17.00
+Total Trade Volume: 40,316,079.97
+Winning Trades: 611
+Losing Trades: 366
+Total Closed Trades: 977
+Trading Days: 1
+Current Leverage: 0.00x
+-----------------------------
+--- WHALE ANALYSIS REPORT ---
+Address: 0x3993ab7a19b7908e73ac8e9bec15430c256fccb3
+-----------------------------
+Cumulative Profit: 10,523.99
+Win Rate: 20.05%
+Avg. PnL per Trade: 13.61
+Total Trade Volume: 8,243,488.99
+Winning Trades: 155
+Losing Trades: 618
+Total Closed Trades: 773
+Trading Days: 17
+Current Leverage: 0.00x
+-----------------------------
+--- WHALE ANALYSIS REPORT ---
+Address: 0xc6ac58a7a63339898aeda32499a8238a46d88e84
+-----------------------------
+Cumulative Profit: 32,839.00
+Win Rate: 61.28%
+Avg. PnL per Trade: 28.83
+Total Trade Volume: 57,102,661.05
+Winning Trades: 698
+Losing Trades: 441
+Total Closed Trades: 1139
+Trading Days: 1
+Current Leverage: 0.00x
+-----------------------------
+--- WHALE ANALYSIS REPORT ---
+Address: 0x94c9fe206ea43185e3de2a42d7b6fb91bb5622bf
+-----------------------------
+Cumulative Profit: 5,252.28
+Win Rate: 49.10%
+Avg. PnL per Trade: 5.25
+Total Trade Volume: 7,362,993.10
+Winning Trades: 491
+Losing Trades: 509
+Total Closed Trades: 1000
+Trading Days: 113
+Current Leverage: 0.00x
+-----------------------------
+--- WHALE ANALYSIS REPORT ---
+Address: 0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00
+-----------------------------
+Cumulative Profit: -3,535.47
+Win Rate: 43.76%
+Avg. PnL per Trade: -6.39
+Total Trade Volume: 8,713,536.92
+Winning Trades: 242
+Losing Trades: 311
+Total Closed Trades: 553
+Trading Days: 1
+Current Leverage: 0.00x
+-----------------------------
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0xcc321a1292c9d70b076115711c3bc6163026664f
+Trade Value: 114,805.775
+Coin: BTC, Side: A, Size: 0.99599
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0xcc321a1292c9d70b076115711c3bc6163026664f...
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x335f45392f8d87745aaae68f5c192849afd9b60e
+Trade Value: 59,997.217
+Coin: BTC, Side: A, Size: 0.52052
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x335f45392f8d87745aaae68f5c192849afd9b60e...
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235
+Trade Value: 114,116.621
+Coin: BTC, Side: A, Size: 0.99008
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235...
+--- WHALE ANALYSIS REPORT ---
+Address: 0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235
+-----------------------------
+Cumulative Profit: 8,646.14
+Win Rate: 57.24%
+Avg. PnL per Trade: 12.16
+Total Trade Volume: 53,851,269.30
+Winning Trades: 407
+Losing Trades: 304
+Total Closed Trades: 711
+Trading Days: 1
+Current Leverage: 0.00x
+-----------------------------
+--- WHALE ANALYSIS REPORT ---
+Address: 0xcc321a1292c9d70b076115711c3bc6163026664f
+-----------------------------
+Cumulative Profit: -29,304.98
+Win Rate: 24.21%
+Avg. PnL per Trade: -34.12
+Total Trade Volume: 36,105,106.35
+Winning Trades: 208
+Losing Trades: 651
+Total Closed Trades: 859
+Trading Days: 239
+Current Leverage: 0.00x
+-----------------------------
+--- WHALE ANALYSIS REPORT ---
+Address: 0x335f45392f8d87745aaae68f5c192849afd9b60e
+-----------------------------
+Cumulative Profit: -108,316.26
+Win Rate: 6.68%
+Avg. PnL per Trade: -89.37
+Total Trade Volume: 48,485,532.87
+Winning Trades: 81
+Losing Trades: 1131
+Total Closed Trades: 1212
+Trading Days: 1
+Current Leverage: 0.00x
+-----------------------------
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0xce75a235d1a055e4b3eb88545f7215c6f963055a
+Trade Value: 99,915.722
+Coin: BTC, Side: A, Size: 0.86688
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0xce75a235d1a055e4b3eb88545f7215c6f963055a...
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x335ec2f6a188c47177c0c445d734b465da2713e3
+Trade Value: 99,915.722
+Coin: BTC, Side: A, Size: 0.86688
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x335ec2f6a188c47177c0c445d734b465da2713e3...
+--- WHALE ANALYSIS REPORT ---
+Address: 0x335ec2f6a188c47177c0c445d734b465da2713e3
+-----------------------------
+Cumulative Profit: -34,163.43
+Win Rate: 36.70%
+Avg. PnL per Trade: -33.17
+Total Trade Volume: 16,480,264.89
+Winning Trades: 378
+Losing Trades: 652
+Total Closed Trades: 1030
+Trading Days: 25
+Current Leverage: 0.00x
+-----------------------------
+--- WHALE ANALYSIS REPORT ---
+Address: 0xce75a235d1a055e4b3eb88545f7215c6f963055a
+-----------------------------
+Cumulative Profit: 706.11
+Win Rate: 55.64%
+Avg. PnL per Trade: 0.65
+Total Trade Volume: 53,104,443.87
+Winning Trades: 607
+Losing Trades: 484
+Total Closed Trades: 1091
+Trading Days: 2
+Current Leverage: 0.00x
+-----------------------------
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x352deb23bebae8b4c57d0ae341d9c1951fd8425a
+Trade Value: 51,861.126
+Coin: BTC, Side: B, Size: 0.44991
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x352deb23bebae8b4c57d0ae341d9c1951fd8425a...
+--- WHALE ANALYSIS REPORT ---
+Address: 0x352deb23bebae8b4c57d0ae341d9c1951fd8425a
+-----------------------------
+Cumulative Profit: -49,582.29
+Win Rate: 40.93%
+Avg. PnL per Trade: -44.11
+Total Trade Volume: 9,775,855.57
+Winning Trades: 460
+Losing Trades: 664
+Total Closed Trades: 1124
+Trading Days: 21
+Current Leverage: 0.00x
+-----------------------------
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0xaf2ac71f62f341e5823d6985492409e92c940447
+Trade Value: 50,396.242
+Coin: BTC, Side: A, Size: 0.43716
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0xaf2ac71f62f341e5823d6985492409e92c940447...
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x2cb562384765bea1612ceb60007e315f904fbe86
+Trade Value: 74,468.068
+Coin: BTC, Side: A, Size: 0.64597
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x2cb562384765bea1612ceb60007e315f904fbe86...
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x551946bd7965303493ff47ecd8c7f2ba8d754d0d
+Trade Value: 57,230.1
+Coin: BTC, Side: A, Size: 0.49644
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x551946bd7965303493ff47ecd8c7f2ba8d754d0d...
+--- WHALE ANALYSIS REPORT ---
+Address: 0xaf2ac71f62f341e5823d6985492409e92c940447
+-----------------------------
+Cumulative Profit: -353.60
+Win Rate: 36.14%
+Avg. PnL per Trade: -0.48
+Total Trade Volume: 10,676,751.01
+Winning Trades: 266
+Losing Trades: 470
+Total Closed Trades: 736
+Trading Days: 1
+Current Leverage: 0.00x
+-----------------------------
+--- WHALE ANALYSIS REPORT ---
+Address: 0x551946bd7965303493ff47ecd8c7f2ba8d754d0d
+-----------------------------
+Cumulative Profit: -1,451.57
+Win Rate: 31.96%
+Avg. PnL per Trade: -1.71
+Total Trade Volume: 14,012,337.53
+Winning Trades: 271
+Losing Trades: 577
+Total Closed Trades: 848
+Trading Days: 1
+Current Leverage: 0.00x
+-----------------------------
+--- WHALE ANALYSIS REPORT ---
+Address: 0x2cb562384765bea1612ceb60007e315f904fbe86
+-----------------------------
+Cumulative Profit: -405.11
+Win Rate: 32.25%
+Avg. PnL per Trade: -0.40
+Total Trade Volume: 11,375,043.13
+Winning Trades: 328
+Losing Trades: 689
+Total Closed Trades: 1017
+Trading Days: 1
+Current Leverage: 0.00x
+-----------------------------
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x07fd7e702ba749ffa49c3a6c17fcd9e6c7b7082a
+Trade Value: 51,437.49
+Coin: BTC, Side: A, Size: 0.4462
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x07fd7e702ba749ffa49c3a6c17fcd9e6c7b7082a...
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x9985109b323ff1609ca76b7d63ff5800c19be28c
+Trade Value: 52,999.319
+Coin: BTC, Side: A, Size: 0.45984
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x9985109b323ff1609ca76b7d63ff5800c19be28c...
+--- WHALE ANALYSIS REPORT ---
+Address: 0x07fd7e702ba749ffa49c3a6c17fcd9e6c7b7082a
+-----------------------------
+Cumulative Profit: -17,350.33
+Win Rate: 33.58%
+Avg. PnL per Trade: -9.99
+Total Trade Volume: 82,795,545.27
+Winning Trades: 583
+Losing Trades: 1153
+Total Closed Trades: 1736
+Trading Days: 1
+Current Leverage: 0.00x
+-----------------------------
+--- WHALE ANALYSIS REPORT ---
+Address: 0x9985109b323ff1609ca76b7d63ff5800c19be28c
+-----------------------------
+Cumulative Profit: -19,885.99
+Win Rate: 45.53%
+Avg. PnL per Trade: -21.41
+Total Trade Volume: 1,963,016.85
+Winning Trades: 423
+Losing Trades: 506
+Total Closed Trades: 929
+Trading Days: 496
+Current Leverage: 0.00x
+-----------------------------
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x9fa104fb1f8943ec2de16633e1afc3fc92c0d5b5
+Trade Value: 99,993.659
+Coin: BTC, Side: B, Size: 0.86718
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x9fa104fb1f8943ec2de16633e1afc3fc92c0d5b5...
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x023a3d058020fb76cca98f01b3c48c8938a22355
+Trade Value: 80,052.356
+Coin: BTC, Side: B, Size: 0.69423
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x023a3d058020fb76cca98f01b3c48c8938a22355...
+
+--- POTENTIAL WHALE SPOTTED ---
+Address: 0x09bc1cf4d9f0b59e1425a8fde4d4b1f7d3c9410d
+Trade Value: 149,987.619
+Coin: BTC, Side: B, Size: 1.3007
+------------------------------------
+
+
+[Analysis]: Starting analysis for 0x09bc1cf4d9f0b59e1425a8fde4d4b1f7d3c9410d...
+--- WHALE ANALYSIS REPORT ---
+Address: 0x09bc1cf4d9f0b59e1425a8fde4d4b1f7d3c9410d
+-----------------------------
+Cumulative Profit: 159.60
+Win Rate: 67.76%
+Avg. PnL per Trade: 0.40
+Total Trade Volume: 47,188,900.33
+Winning Trades: 269
+Losing Trades: 128
+Total Closed Trades: 397
+Trading Days: 1
+Current Leverage: 0.00x
+-----------------------------
+--- WHALE ANALYSIS REPORT ---
+Address: 0x9fa104fb1f8943ec2de16633e1afc3fc92c0d5b5
+-----------------------------
+Cumulative Profit: 6,988.53
+Win Rate: 100.00%
+Avg. PnL per Trade: 5.37
+Total Trade Volume: 16,608,534.81
+Winning Trades: 1302
+Losing Trades: 0
+Total Closed Trades: 1302
+Trading Days: 1
+Current Leverage: 0.00x
+-----------------------------
+--- WHALE ANALYSIS REPORT ---
+Address: 0x023a3d058020fb76cca98f01b3c48c8938a22355
+-----------------------------
+Cumulative Profit: 1,540.06
+Win Rate: 36.27%
+Avg. PnL per Trade: 1.78
+Total Trade Volume: 8,799,157.96
+Winning Trades: 313
+Losing Trades: 550
+Total Closed Trades: 863
+Trading Days: 1
+Current Leverage: 0.00x
+-----------------------------
